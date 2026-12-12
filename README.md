@@ -67,7 +67,7 @@ https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%
 
 The following image shows the assembled hardware prototype of the Smart Water Leakage Monitoring System.
 
-![Assembled Prototype](images/assembled-prototype.png)
+https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%20Image-prototype%202026-12-12%20at%2010.27.21.jpeg
 
 ---
 
