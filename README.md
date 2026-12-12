@@ -45,7 +45,7 @@ The system identifies unusual differences in water flow and provides alerts thro
 
 The block diagram represents the overall arrangement of the ESP32, sensors, Android application, water pump, buzzer and LCD.
 
-![Block Diagram](images/block-diagram.png)
+https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%20Image%202026-12-12%20at%2010.27.20.jpeg
 
 ## 5.2 Circuit Diagram
 
