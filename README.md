@@ -57,7 +57,7 @@ https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%
 
 The 3D model represents the proposed physical structure of the project.
 
-![3D Model](images/3d-model-design.png)
+https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%20Image-3D%202026-12-12%20at%2010.27.20.jpeg
 
 ---
 
