@@ -99,7 +99,7 @@ The prototype was tested for water flow monitoring and possible leakage detectio
 
 ## 📄 11. Project Documentation
 
-[View Complete Project Report](documentation/Smart-Water-Leakage-Project-Report.pdf)
+https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/project%20ppt.pdf
 
 ## 👥 12. Project Team
 
