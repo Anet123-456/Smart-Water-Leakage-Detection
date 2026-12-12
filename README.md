@@ -75,7 +75,7 @@ https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%
 
 Watch the demonstration of our working prototype.
 
-**Video Link:** PASTE YOUR VIDEO LINK HERE
+https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/working%20viedio.mp4
 
 ---
 
