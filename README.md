@@ -51,7 +51,7 @@ https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%
 
 The circuit diagram illustrates the hardware connections between the ESP32 and the other electronic components.
 
-![Circuit Diagram](images/circuit-diagram.png)
+https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%20Image-circuit%20diagram%202026-12-12%20at%2010.27.20.jpeg
 
 ## 5.3 3D Model Design
 
