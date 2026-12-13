@@ -1,117 +1,69 @@
 # 💧 SMART WATER LEAKAGE MONITORING SYSTEM
+### An ESP32-Based IoT Water Leakage Detection and Monitoring System
 
-### An ESP32-Based Water Leakage Detection and Monitoring System
+## 1. Project Overview
+The Smart Water Leakage Monitoring System is an IoT-based project designed to detect possible water leakage by continuously monitoring and comparing inlet and outlet water flow rates. Using an ESP32 microcontroller and water flow sensors, the system identifies unusual flow differences and provides alerts through an LCD display and buzzer. An Android application is also integrated for monitoring.
 
----
+## 2. Aim and Objectives
+- Develop an automatic water leakage detection system.
+- Monitor inlet and outlet water flow continuously.
+- Identify possible leakage through flow-rate comparison.
+- Provide immediate alerts when unusual differences are detected.
+- Minimise water wastage and improve water management.
 
-## 📌 1. Project Overview
-
-The Smart Water Leakage Monitoring System is an ESP32-based project developed to detect possible water leakage by continuously monitoring and comparing inlet and outlet water flow rates.
-
-The system identifies unusual differences in water flow and provides alerts through an LCD display and buzzer. An Android application is also integrated for monitoring.
-
-## 🎯 2. Aim and Objectives
-
-- Detect water leakage at an early stage.
-- Monitor inlet and outlet water flow rates.
-- Reduce water wastage.
-- Provide alerts when possible leakage is detected.
-- Improve water monitoring and management.
-
-## 🔧 3. Hardware Components
-
+## 3. Hardware Components
 - ESP32 Microcontroller
 - YF-S201 Water Flow Sensors
-- LCD Display
-- Relay Module
-- Buzzer
+- 5V Relay Module
 - Water Pump
+- LCD Display
+- 12V Buzzer
 - Connecting Wires
 
-## ⚙️ 4. Working Principle
-
-1. Two water flow sensors measure the inlet and outlet water flow.
-2. The ESP32 receives the readings from the sensors.
-3. It compares the inlet and outlet flow rates.
+## 4. Working Principle
+1. Water flow sensors measure inlet and outlet flow rates.
+2. The ESP32 receives and processes the sensor readings.
+3. Both flow rates are compared.
 4. If the difference exceeds the specified threshold, possible leakage is detected.
-5. The buzzer provides an alert and the LCD displays the system status.
-6. The Android application is integrated for monitoring.
+5. The buzzer and LCD provide leakage alerts.
+6. The Android application supports system monitoring.
 
----
+## 5. Project Design
+The following section presents the system architecture, electrical connections and proposed physical model.
 
-# 📐 5. PROJECT DESIGN
+### 5.1 Block Diagram
 
-## 5.1 Block Diagram
+### 5.2 Circuit Diagram
 
-The block diagram represents the overall arrangement of the ESP32, sensors, Android application, water pump, buzzer and LCD.
+### 5.3 3D Model Design
 
-https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%20Image%202026-12-12%20at%2010.27.20.jpeg
+## 6. Hardware Implementation
+This section presents the assembled prototype and actual hardware implementation.
 
-## 5.2 Circuit Diagram
+## 7. Software Flow and Logic
+The software continuously reads sensor values, compares the flow rates and checks for possible leakage. Based on the detected condition, the system generates alerts or continues normal monitoring.
 
-The circuit diagram illustrates the hardware connections between the ESP32 and the other electronic components.
+## 8. Working Demonstration
+The working demonstration presents the system operation and leakage detection process.
 
-https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%20Image-circuit%20diagram%202026-12-12%20at%2010.27.20.jpeg
-
-## 5.3 3D Model Design
-
-The 3D model represents the proposed physical structure of the project.
-
-https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%20Image-3D%202026-12-12%20at%2010.27.20.jpeg
-
----
-
-# 📷 6. HARDWARE IMPLEMENTATION
-
-## Assembled Prototype
-
-The following image shows the assembled hardware prototype of the Smart Water Leakage Monitoring System.
-
-https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/WhatsApp%20Image-prototype%202026-12-12%20at%2010.27.21.jpeg
-
----
-
-# 🎥 7. WORKING DEMONSTRATION
-
-Watch the demonstration of our working prototype.
-
-https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/working%20viedio.mp4
-
----
-
-## ⚠️ 8. Challenges Faced
-
-- Integrating the sensors and microcontroller.
+## 9. Challenges Faced
+- Integrating multiple hardware and communication components.
 - Maintaining a stable power supply.
-- Troubleshooting hardware connections.
-- Handling an initially damaged sensor.
+- Troubleshooting a damaged sensor received during the initial purchase.
 
-## ✅ 9. Results and Observations
+## 10. Results and Observations
+- Successfully demonstrated leakage detection through flow-rate comparison.
+- Provided early warnings during testing.
+- Continued operating after multiple leakage detections.
+- Demonstrated the possibility of extending the system to multiple monitoring locations.
 
-The prototype was tested for water flow monitoring and possible leakage detection. The system provided alerts during the tests and demonstrated the potential for early leakage identification.
+## 11. Future Scope
+- Expand monitoring to multiple pipelines.
+- Introduce improved remote monitoring.
+- Implement data logging.
+- Explore automatic water supply shut-off during leakage detection.
 
-## 🚀 10. Future Scope
+## 12. Project Documentation
+Complete project documentation is available in the repository.
 
-- Monitoring multiple pipelines.
-- Improving remote monitoring.
-- Enhancing automatic water supply control.
-- Adding more advanced alert features.
-
-## 📄 11. Project Documentation
-
-https://github.com/Anet123-456/Smart-Water-Leakage-Detection/blob/main/project%20ppt.pdf
-
-## 👥 12. Project Team
-
-- Anet Elizabeth
-- Ansil
-- Anusree Baburaj
-- Archana K B
-
----
-
-**Project Domain:** Electronics and Communication Engineering
-
-**Platform:** ESP32
-
-**Technologies:** Embedded Systems | IoT | Water Flow Monitoring
+**Project Domain:** Internet of Things (IoT) | Embedded Systems | Water Conservation
